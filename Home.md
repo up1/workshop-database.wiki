@@ -1,5 +1,5 @@
 # List of workshop
   * Create table
-  * CRUD opertaion
+  * CRUD operation
   * Join
   * Index
