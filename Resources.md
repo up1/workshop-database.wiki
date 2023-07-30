@@ -1,0 +1,1 @@
+* https://github.com/evgeniy-khist/postgresql-performance-essentials
