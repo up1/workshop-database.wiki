@@ -4,3 +4,6 @@
 ## Normalization
 * https://www.splunk.com/en_us/blog/learn/data-normalization.html
 * https://www.guru99.com/database-normalization.html
+
+## Indexing
+* https://leopard.in.ua/2015/04/13/postgresql-indexes
