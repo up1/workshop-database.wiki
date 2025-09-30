@@ -1,5 +1,6 @@
 ## PostgrerSQL
 * https://github.com/evgeniy-khist/postgresql-performance-essentials
+* [A Quick(ish) Introduction to Tuning Postgres](https://byteofdev.com/posts/tuning-postgres-intro/)
 
 ## Normalization
 * https://www.splunk.com/en_us/blog/learn/data-normalization.html
