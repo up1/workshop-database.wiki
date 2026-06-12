@@ -9,3 +9,4 @@
 
 ## Tools
 * https://database.build/
+* [Entity Relationship Diagrams](https://mermaid.ai/open-source/syntax/entityRelationshipDiagram.html)
