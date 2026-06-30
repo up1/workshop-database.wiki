@@ -4,6 +4,12 @@
   * Join
   * Index
 
+## List of workshop
+* [Improve performance](https://github.com/up1/workshop-improve-performance-2026)
+  * PostgreSQL
+  * Redis
+  * K6
+
 ## Database
 * [Vector database with pgvector](https://github.com/up1/workshop-basic-llm/tree/main/workshop/basic_pgvector)
 
